@@ -4,7 +4,7 @@
   "main": "node_modules/expo/AppEntry.js",
   "scripts": {
     "ci": "watchman watch-del-all && rm -rf node_modules && npm install",
-    "start": "watchman watch-del-all && APP_ENV=prod npx expo start -c",
+    "start": "node init && watchman watch-del-all && APP_ENV=prod npx expo start -c",
     "android": "APP_ENV=prod npx expo start --android",
     "ios": "APP_ENV=prod npx expo start --ios",
     "web": "APP_ENV=prod npx expo start --web",
